@@ -38,11 +38,22 @@ There are two steps to loading the network. The first step is to create a dictio
 ![](https://github.com/plfoley10/UMKC_CSEE5590_AI_CYBER_SECURITY/blob/master/ICP2/Photos/Part%206/loadwithcheckpoint.JPG)
 ![](https://github.com/plfoley10/UMKC_CSEE5590_AI_CYBER_SECURITY/blob/master/ICP2/Photos/Part%206/loaddict.JPG)
 
+An issue that can occur when reloading a network is if the user forgets what the original architecture is and tries to specify a different architecture when loading the network. To fix this issue the architecture should be saved in the file as well as the network weights and biases. The following code demonstrates this:
 
+![](https://github.com/plfoley10/UMKC_CSEE5590_AI_CYBER_SECURITY/blob/master/ICP2/Photos/Part%206/dict.JPG)
+
+
+The last part of the ICP explored using dataset that wasn't apart of Pytorch datasets. The dataset that was used originally did not come in the form that was necessary to load the data properly. The images needed to be divided into a dogs folder and cats folder for both the training and testing sets. In addition, the naming convention for the images caused and error. Therefore, the images were renamed to generic names. After setting the folder up the way Pytorch requires it the following code was used to transform the images and load both the training and testing datasets:
+
+![](https://github.com/plfoley10/UMKC_CSEE5590_AI_CYBER_SECURITY/blob/master/ICP2/Photos/Part%207/loaddata.JPG)
+
+After the data was loaded Alexnet was used to classify the images. In this case the pretrained Alexnet was used and did not perform well since cats and dogs were not class Alexnet recognized. To get a better accuracy retraining the last couple layers would need to occur. The training, testing, and results for the pretrained Alexnet are shown below:
+
+![](https://github.com/plfoley10/UMKC_CSEE5590_AI_CYBER_SECURITY/blob/master/ICP2/Photos/Part%207/networkandtest.JPG)
 
 4.0 Datasets
 
-Two different datasets were used. The first dataset, the fashion MNIST dataset, consisted of training set of 60,000 images and a test set of 10,000 images. The fashion MNIST dataset only contains ten different images. The second dataset consisted of images of cats and dogs. The training set had over 25,000 images and the test set had over 12,000 images. The dataset originally did not come in the form that was necessary to load the data properly. The images needed to be divided into a dogs folder and cats folder for both the training and testing sets. In addition, the naming convention for the images caused and error. Therefore, the images were renamed to generic names.
+Two different datasets were used. The first dataset, the fashion MNIST dataset, consisted of training set of 60,000 images and a test set of 10,000 images. The fashion MNIST dataset only contains ten different images. The second dataset consisted of images of cats and dogs. The training set had over 25,000 images and the test set had over 12,000 images.
 
 5.0 Evaluation
 
