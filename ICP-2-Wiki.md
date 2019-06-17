@@ -1,10 +1,10 @@
 1.0 Introduction
 
-In this In Class Programming Pytorch was explored.
+In this In Class Programming neural networks training and testing were explored.
 
 2.0 Objective
 
-For ICP 1, the objective is to understand the following: What a Pytorch tensor is and how to convert it to and from a numpy array. How to load training and testing data. How to build a neural network. How to train and test a neural network.
+For ICP 2, the objective is to understand the following: How to train and test a neural network, how to add dropout layers to a neural network to help the network not be overfit, how to save and load a neural network, and how to load data that is not a preexisting dataset in Pytorch.
 
 3.0 Explanation
 
