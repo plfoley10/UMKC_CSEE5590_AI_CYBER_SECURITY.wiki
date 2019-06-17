@@ -21,6 +21,24 @@ After building the network, the network was trained and also tested. This step i
 ![](https://github.com/plfoley10/UMKC_CSEE5590_AI_CYBER_SECURITY/blob/master/ICP2/Photos/Part%205/networkwithtesting.JPG)
 ![](https://github.com/plfoley10/UMKC_CSEE5590_AI_CYBER_SECURITY/blob/master/ICP2/Photos/Part%205/results.JPG)
 
+To help with overfitting one method that is used is called dropout. This randomly selects input units to be dropped. In this network anything with a probability of 0.2 will be selected. This is shown in the following code:
+
+![](https://github.com/plfoley10/UMKC_CSEE5590_AI_CYBER_SECURITY/blob/master/ICP2/Photos/Part%205/dropout.JPG)
+
+The following shows the results of training and testing of this new network:
+
+![](https://github.com/plfoley10/UMKC_CSEE5590_AI_CYBER_SECURITY/blob/master/ICP2/Photos/Part%205/result2.JPG)
+
+The next part of the ICP covers saving and loading of a network. After building, testing, and training a model it can be saved and loaded for a later time frame. To save the state of a network use the following code:
+
+![](https://github.com/plfoley10/UMKC_CSEE5590_AI_CYBER_SECURITY/blob/master/ICP2/Photos/Part%206/savenetwork.JPG)
+
+There are two steps to loading the network. The first step is to create a dictionary that contains all the weights, bias, etc. After the dictionary is created then using that dictionary to create a network:
+
+![](https://github.com/plfoley10/UMKC_CSEE5590_AI_CYBER_SECURITY/blob/master/ICP2/Photos/Part%206/loadwithcheckpoint.JPG)
+![](https://github.com/plfoley10/UMKC_CSEE5590_AI_CYBER_SECURITY/blob/master/ICP2/Photos/Part%206/loaddict.JPG)
+
+
 
 4.0 Datasets
 
