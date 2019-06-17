@@ -14,12 +14,12 @@ It is important to not only train your neural network but to also test the netwo
 
 The next part involves building the network. To begin with we will not have a dropout layer. See below code that shows the network:
 
-https://github.com/plfoley10/UMKC_CSEE5590_AI_CYBER_SECURITY/blob/master/ICP2/Photos/Part%205/buildnetwork.JPG
+![](https://github.com/plfoley10/UMKC_CSEE5590_AI_CYBER_SECURITY/blob/master/ICP2/Photos/Part%205/buildnetwork.JPG)
 
 After building the network, the network was trained and also tested. This step is shown in the code below as well as the results from the training and testing:
 
 ![](https://github.com/plfoley10/UMKC_CSEE5590_AI_CYBER_SECURITY/blob/master/ICP2/Photos/Part%205/networkwithtesting.JPG)
-https://github.com/plfoley10/UMKC_CSEE5590_AI_CYBER_SECURITY/blob/master/ICP2/Photos/Part%205/results.JPG
+![](https://github.com/plfoley10/UMKC_CSEE5590_AI_CYBER_SECURITY/blob/master/ICP2/Photos/Part%205/results.JPG)
 
 
 4.0 Datasets
