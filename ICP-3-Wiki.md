@@ -42,7 +42,7 @@ The sensitivity results for the summation are shown below:
 
 The sensitivity results for the mean are shown below:
 
-![]https://github.com/plfoley10/UMKC_CSEE5590_AI_CYBER_SECURITY/blob/master/ICP3/Photos/meansenresult.JPG
+![](https://github.com/plfoley10/UMKC_CSEE5590_AI_CYBER_SECURITY/blob/master/ICP3/Photos/meansenresult.JPG)
 
 The sensitivity results for the threshold are shown below:
 
